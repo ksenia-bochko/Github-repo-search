@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>GitHub Repository Search</title>
+		<script src="https://kit.fontawesome.com/df0ca57741.js"></script>
+	</head>
+	<body>
+		<main class="container">
+			<header class="header">
+				<img
+					class="header__logo"
+					src="assets/img/Github_logo_svg.svg.webp"
+					alt="GitHub"
+				/>
+				<h1>GitHub <span id="title__accent">Repository</span> Search</h1>
+				<p class="title__subtext">Поиск и сохранение репозиториев с GitHub</p>
+			</header>
+
+			<div class="search">
+				<i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+				<label for="search" class="visually-hidden">Поиск репозиториев</label>
+				<input type="search" id="search" placeholder="Поиск репозиториев..." />
+			</div>
+
+			<section id="suggestions" aria-label="Результаты поиска"></section>
+
+			<section
+				class="repositories__wrapper"
+				aria-labelledby="repositories-heading"
+			>
+				<h2 id="repositories-heading">
+					<i class="fa-regular fa-bookmark" aria-hidden="true"></i>
+					<span>Added repositories</span>
+					<span class="repositories__count">0</span>
+				</h2>
+				<div id="repositories"></div>
+			</section>
+		</main>
+	</body>
+</html>
